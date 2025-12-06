@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 4D Time-Compressed IK Solver",
+  "description": "A WebGPU implementation of trajectory-based IK. It solves the entire motion manifold in parallel (spacetime) rather than frame-by-frame, eliminating popping and sliding.",
+  "requestFramePermissions": []
+}
